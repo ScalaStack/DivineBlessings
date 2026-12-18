@@ -1,0 +1,50 @@
+/gamemode creative
+/summon minecraft:warden
+/gamemode survival
+/damage Dev 1 minecraft:fall
+/tp ~ 1000 ~
+/tp ~ 5000 ~
+/summon minecraft:warden
+/tp @e Dev
+/kill @E
+/kill @e
+/damage Dev 1000
+/damage Dev 4000
+/damage Dev 1000000
+/gamemode creative
+/gamemode survival
+/give Dev minecraft:wheat_seeds
+/give Dev minecraft:wooden_sword
+/give Dev minecraft:shield
+/give Dev minecraft:trident
+/gamemode survival
+/damage Dev 1000
+/give Dev minecraft:wooden_sword
+/give Dev minecraft:shield
+/give Dev minecraft:trident
+/kill
+/give Dev minecraft:shield
+/kill @e
+/give Dev minecraft:clock
+/summon minecraft:pig
+/summon minecraft:warden
+/give Dev minecraft:clock
+/gamemode spectator
+/time set day
+/gamemode creative
+/gamemode survival
+/summon minecraft:villager
+/give Dev minecraft:clock
+/summon minecraft:pig
+/give Dev minecraft:clock
+/summon minecraft:zombie
+/tp ~ 1000 ~
+/give Dev minecraft:clock
+/gamemode spectator
+/gamemode survival
+/give Dev minecraft:clock
+/summon minecraft:skeleton
+/give Dev minecraft:clock
+/summon minecraft:skeleton
+/summon minecraft:warden
+/kill @e

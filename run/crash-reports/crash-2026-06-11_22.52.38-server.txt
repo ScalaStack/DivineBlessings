@@ -1,0 +1,167 @@
+---- Minecraft Crash Report ----
+// I let you down. Sorry :(
+
+Time: 2026-06-11 22:52:38
+Description: Ticking entity
+
+java.lang.IllegalArgumentException: global portal is not synced by this
+	at MC-BOOTSTRAP/org.apache.commons.lang3@3.14.0/org.apache.commons.lang3.Validate.isTrue(Validate.java:572) ~[commons-lang3-3.14.0.jar%23156!/:3.14.0] {re:mixin}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.Portal.reloadAndSyncToClient(Portal.java:506) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.updateClusterStatusServer(PortalExtension.java:289) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.tick(PortalExtension.java:155) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.lambda$init$1(PortalExtension.java:42) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23150!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23150!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23150!/:?] {}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.Portal.tick(Portal.java:929) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:777) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.Level.guardEntityTick(Level.java:605) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinLevel from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.lambda$tick$2(ServerLevel.java:423) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:403) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1052) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:932) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.server.IntegratedServer.tickServer(IntegratedServer.java:113) ~[neoforge-21.1.230.jar%23189!/:?] {re:classloading,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:713) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {re:mixin}
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at MC-BOOTSTRAP/org.apache.commons.lang3@3.14.0/org.apache.commons.lang3.Validate.isTrue(Validate.java:572) ~[commons-lang3-3.14.0.jar%23156!/:3.14.0] {re:mixin}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.Portal.reloadAndSyncToClient(Portal.java:506) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.updateClusterStatusServer(PortalExtension.java:289) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.tick(PortalExtension.java:155) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.PortalExtension.lambda$init$1(PortalExtension.java:42) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:classloading}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.ConsumerEventHandler.invoke(ConsumerEventHandler.java:27) ~[bus-8.0.5.jar%23150!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:360) ~[bus-8.0.5.jar%23150!/:?] {}
+	at MC-BOOTSTRAP/net.neoforged.bus/net.neoforged.bus.EventBus.post(EventBus.java:328) ~[bus-8.0.5.jar%23150!/:?] {}
+	at TRANSFORMER/immersive_portals_core@6.0.7/qouteall.imm_ptl.core.portal.Portal.tick(Portal.java:929) ~[immersive-portals-neoforge-6.0.7.jar%23193!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.tickNonPassenger(ServerLevel.java:777) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.Level.guardEntityTick(Level.java:605) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinLevel from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.lambda$tick$2(ServerLevel.java:423) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,re:classloading}
+-- Entity being ticked --
+Details:
+	Entity Type: immersive_portals:portal (qouteall.imm_ptl.core.portal.Portal)
+	Entity ID: 523
+	Entity Name: Portal
+	Entity's Exact location: 30.35, 142.00, -0.88
+	Entity's Block location: World: (30,142,-1), Section: (at 14,14,15 in 1,8,-1; chunk contains blocks 16,-64,-16 to 31,319,-1), Region: (0,-1; contains chunks 0,-32 to 31,-1, blocks 0,-64,-512 to 511,319,-1)
+	Entity's Momentum: 0.00, 0.00, 0.00
+	Entity's Passengers: []
+	Entity's Vehicle: null
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.Level.guardEntityTick(Level.java:605) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:computing_frames,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinLevel from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.lambda$tick$2(ServerLevel.java:423) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.world.level.entity.EntityTickList.forEach(EntityTickList.java:53) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,re:classloading}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.tick(ServerLevel.java:403) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1052) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:932) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.server.IntegratedServer.tickServer(IntegratedServer.java:113) ~[neoforge-21.1.230.jar%23189!/:?] {re:classloading,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:713) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {re:mixin}
+
+
+-- Affected level --
+Details:
+	All players: 1 total; [ServerPlayer['Dev'/55, l='ServerWorld minecraft:overworld New World', x=25.35, y=142.00, z=-0.88]]
+	Chunk stats: 2539
+	Level dimension: minecraft:overworld
+	Level spawn location: World: (0,144,0), Section: (at 0,0,0 in 0,9,0; chunk contains blocks 0,-64,0 to 15,319,15), Region: (0,0; contains chunks 0,0 to 31,31, blocks 0,-64,0 to 511,319,511)
+	Level time: 423 game time, 423 day time
+	Level name: New World
+	Level game mode: Game mode: survival (ID 0). Hardcore: false. Commands: true
+	Level weather: Rain time: 41729 (now: false), thunder time: 44570 (now: false)
+	Known server brands: neoforge
+	Removed feature flags: 
+	Level was modded: true
+	Level storage version: 0x04ABD - Anvil
+	Loaded entity count: 304
+Stacktrace:
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.level.ServerLevel.fillReportDetails(ServerLevel.java:1745) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinServerLevel from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.debug.MixinServerLevel_Debug from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickChildren(MinecraftServer.java:1055) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.tickServer(MinecraftServer.java:932) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.client.server.IntegratedServer.tickServer(IntegratedServer.java:113) ~[neoforge-21.1.230.jar%23189!/:?] {re:classloading,pl:runtimedistcleaner:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:713) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at TRANSFORMER/minecraft@1.21.1/net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:267) ~[neoforge-21.1.230.jar%23189!/:?] {re:mixin,pl:accesstransformer:B,re:classloading,pl:accesstransformer:B,pl:mixin:APP:imm_ptl.mixins.json:common.MixinMinecraftServer from mod immersive_portals_core,pl:mixin:APP:imm_ptl.mixins.json:common.portal_generation.MixinMinecraftServer_P from mod immersive_portals_core,pl:mixin:APP:imm_ptl_peripheral.mixins.json:common.dim_stack.MixinMinecraftServer_DimStack_CVB from mod immersive_portals_core,pl:mixin:APP:q_misc_util.mixins.json:MixinMinecraftServer_Misc from mod immersive_portals_core,pl:mixin:A}
+	at java.base/java.lang.Thread.run(Thread.java:1583) [?:?] {re:mixin}
+
+
+-- System Details --
+Details:
+	Minecraft Version: 1.21.1
+	Minecraft Version ID: 1.21.1
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 21.0.5, Eclipse Adoptium
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), Eclipse Adoptium
+	Memory: 515600368 bytes (491 MiB) / 1379926016 bytes (1316 MiB) up to 8547991552 bytes (8152 MiB)
+	CPUs: 16
+	Processor Vendor: GenuineIntel
+	Processor Name: 11th Gen Intel(R) Core(TM) i7-11700F @ 2.50GHz
+	Identifier: Intel64 Family 6 Model 167 Stepping 1
+	Microarchitecture: Rocket Lake
+	Frequency (GHz): 2.50
+	Number of physical packages: 1
+	Number of physical CPUs: 8
+	Number of logical CPUs: 16
+	Graphics card #0 name: AMD Radeon RX 7900 XTX
+	Graphics card #0 vendor: Advanced Micro Devices, Inc.
+	Graphics card #0 VRAM (MiB): 24560.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.23033.1002
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 2.67
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 52048.89
+	Virtual memory used (MiB): 35737.66
+	Swap memory total (MiB): 19456.00
+	Swap memory used (MiB): 125.40
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 86060.34, total: 976745.00
+	Space in storage for workdir (MiB): available: 86060.34, total: 976745.00
+	JVM Flags: 0 total; 
+	Server Running: true
+	Player Count: 1 / 8; [ServerPlayer['Dev'/55, l='ServerWorld minecraft:overworld New World', x=25.35, y=142.00, z=-0.88]]
+	Active Data Packs: vanilla, mod_data, mod/immersive_portals_core,q_misc_util,imm_ptl (incompatible), mod/cloth_config (incompatible), mod/divineblessings, mod/neoforge
+	Available Data Packs: bundle, trade_rebalance, vanilla, mod/cloth_config (incompatible), mod/divineblessings, mod/immersive_portals_core,q_misc_util,imm_ptl (incompatible), mod/neoforge, mod_data
+	Enabled Feature Flags: minecraft:vanilla
+	World Generation: Stable
+	World Seed: -4967778850756592709
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Definitely; Client brand changed to 'neoforge'; Server brand changed to 'neoforge'
+	Launched Version: 21.1.230
+	ModLauncher: 11.0.5+main.901c6ea8
+	ModLauncher launch target: forgeclientdev
+	ModLauncher services: 
+		sponge-mixin-0.15.2+mixin.0.8.7.jar mixin PLUGINSERVICE 
+		loader-4.0.42.jar slf4jfixer PLUGINSERVICE 
+		loader-4.0.42.jar runtime_enum_extender PLUGINSERVICE 
+		at-modlauncher-10.0.1.jar accesstransformer PLUGINSERVICE 
+		loader-4.0.42.jar runtimedistcleaner PLUGINSERVICE 
+		modlauncher-11.0.5.jar mixin TRANSFORMATIONSERVICE 
+		modlauncher-11.0.5.jar fml TRANSFORMATIONSERVICE 
+	FML Language Providers: 
+		javafml@4.0
+		lowcodefml@4.0
+		minecraft@4.0
+	Mod List: 
+		cloth-config-neoforge-15.0.140-neoforge.jar       |Cloth Config v15 API          |cloth_config                  |15.0.140            |Manifest: NOSIGNATURE
+		main                                              |DivineBlessings               |divineblessings               |1.0-SNAPSHOT        |Manifest: NOSIGNATURE
+		immersive-portals-neoforge-6.0.7.jar              |Immersive Portals             |immersive_portals_core        |6.0.7               |Manifest: NOSIGNATURE
+		neoforge-21.1.230.jar                             |Minecraft                     |minecraft                     |1.21.1              |Manifest: NOSIGNATURE
+		neoforge-21.1.230.jar                             |NeoForge                      |neoforge                      |21.1.230            |Manifest: NOSIGNATURE
+	Crash Report UUID: 6e99b8f9-a2e8-4cc7-9e9b-91a660ecb7e8
+	FML: 4.0.42
+	NeoForge: 21.1.230
